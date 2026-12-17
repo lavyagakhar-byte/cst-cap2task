@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Shopping</title>
+<style>
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial;
+}
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #232f3e;
+color: white;
+padding: 15px 30px;
+flex-wrap: wrap;
+gap: 20px;
+}
+header input {
+padding: 8px;
+width: 250px;
+}
+nav {
+display: flex;
+gap: 20px;
+background: #37475a;
+padding: 10px 30px;
+}
+nav a {
+color: white;
+text-decoration: none;
+}
+.categories {
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 20px;
+padding: 20px 30px;
+}
+.cat {
+flex: 1;
+background: #eee;
+padding: 20px;
+text-align: center;
+border-radius: 8px;
+}
+.products {
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 20px;
+padding: 20px 30px;
+}
+.card {
+flex: 1;
+min-width: 200px;
+border: 1px solid #ccc;
+border-radius: 8px;
+padding: 15px;
+text-align: center;
+}
+.card img {
+width: 100%;
+height: 150px;
+object-fit: cover;
+}
+.card button {
+background: orange;
+border: none;
+padding: 10px 20px;
+cursor: pointer;
+}
+footer {
+display: flex;
+justify-content: space-between;
+background: #232f3e;
+color: white;
+padding: 15px 30px;
+flex-wrap: wrap;
+}
+footer a {
+color: white;
+margin-left: 10px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>ShopEasy</h1>
+<input type="text" placeholder="Search products">
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">Electronics</a>
+<a href="#">Fashion</a>
+<a href="#">Books</a>
+<a href="#">Contact</a>
+</nav>
+<div class="categories">
+<div class="cat">Electronics</div>
+<div class="cat">Clothing</div>
+<div class="cat">Accessories</div>
+<div class="cat">Books</div>
+</div>
+<div class="products">
+<div class="card"><img src="https://picsum.photos/id/1/300/200" alt="Laptop"><h3>Laptop</h3><p>₹45,000</p><button>Buy Now</button></div>
+<div class="card"><img src="https://picsum.photos/id/2/300/200" alt="Headphones"><h3>Headphones</h3><p>₹2,500</p><button>Buy Now</button></div>
+<div class="card"><img src="https://picsum.photos/id/3/300/200" alt="Shirt"><h3>Shirt</h3><p>₹999</p><button>Buy Now</button></div>
+<div class="card"><img src="https://picsum.photos/id/4/300/200" alt="Watch"><h3>Watch</h3><p>₹3,200</p><button>Buy Now</button></div>
+<div class="card"><img src="https://picsum.photos/id/5/300/200" alt="Book"><h3>Novel</h3><p>₹350</p><button>Buy Now</button></div>
+<div class="card"><img src="https://picsum.photos/id/6/300/200" alt="Bag"><h3>Backpack</h3><p>₹1,500</p><button>Buy Now</button></div>
+</div>
+<footer>
+<span>&copy; 2026 ShopEasy. All rights reserved.</span>
+<span><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">Twitter</a></span>
+</footer>
+</body>
+</html>

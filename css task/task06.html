@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Billing System</title>
+</head>
+<body>
+<h2>Shopping Store Billing System</h2>
+<script>
+let customerName = prompt("Enter customer name:");
+let purchaseAmount = Number(prompt("Enter purchase amount:"));
+let isPremium = confirm("Is the customer a premium member?");
+
+let numberType = 25;
+let stringType = "Hello";
+let booleanType = true;
+let nullType = null;
+let undefinedType;
+let objectType = { item: "Shirt", price: 999 };
+let arrayType = ["Shirt", "Shoes", "Watch"];
+
+console.log(typeof numberType, typeof stringType, typeof booleanType, nullType, undefinedType, typeof objectType, Array.isArray(arrayType));
+
+let discountAmount = 0;
+let finalAmount = purchaseAmount;
+
+let isEligible = purchaseAmount >= 2000;
+let premiumEligible = isPremium && purchaseAmount >= 2000;
+
+let discountRate = isEligible ? (premiumEligible ? 20 : 10) : 0;
+
+discountAmount = purchaseAmount * discountRate / 100;
+finalAmount -= discountAmount;
+
+let status = isPremium ? "Premium" : "Regular";
+
+alert(
+"Customer Name: " + customerName +
+"\nPurchase Amount: ₹" + purchaseAmount +
+"\nMembership: " + status +
+"\nDiscount Received: ₹" + discountAmount +
+"\nFinal Payable Amount: ₹" + finalAmount
+);
+
+document.write("Bill generated for " + customerName + ". Final payable: ₹" + finalAmount);
+</script>
+</body>
+</html>

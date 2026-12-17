@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Records</title>
+</head>
+<body>
+<h2>Open the Console (F12) to see results</h2>
+<script>
+let students = [
+{ id: 1, name: "Aman", marks: 75, attendance: 85 },
+{ id: 2, name: "Priya", marks: 55, attendance: 90 },
+{ id: 3, name: "Rahul", marks: 80, attendance: 75 },
+{ id: 4, name: "Neha", marks: 65, attendance: 95 },
+{ id: 5, name: "Karan", marks: 45, attendance: 70 }
+];
+
+let found = students.find(s => s.id === 3);
+console.log("Student with ID 3:", found);
+
+let names = students.map(s => s.name);
+console.log("Names:", names);
+
+let passed = students.filter(s => s.marks >= 60);
+console.log("Students with 60+ marks:", passed);
+
+students.forEach(s => {
+console.log("Name: " + s.name);
+console.log("Marks: " + s.marks);
+});
+
+let total = students.reduce((sum, s) => sum + s.marks, 0);
+console.log("Total Marks: " + total);
+
+let average = students.reduce((sum, s) => sum + s.marks, 0) / students.length;
+console.log("Average Marks: " + average);
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Food Ordering</title>
+</head>
+<body>
+<h2>Online Food Ordering System</h2>
+<script>
+let menu = [
+{ id: 1, name: "Pizza", price: 250, available: true },
+{ id: 2, name: "Burger", price: 120, available: true },
+{ id: 3, name: "Pasta", price: 180, available: false },
+{ id: 4, name: "Sandwich", price: 90, available: true },
+{ id: 5, name: "Fries", price: 110, available: true }
+];
+
+let numberType = 10;
+let stringType = "Restaurant";
+let booleanType = true;
+let nullType = null;
+let undefinedType;
+let objectType = { name: "Cafe", city: "Delhi" };
+let arrayType = [1, 2, 3];
+console.log(typeof numberType, typeof stringType, typeof booleanType, nullType, undefinedType, typeof objectType, Array.isArray(arrayType));
+
+let customerName = prompt("Enter your name:");
+let itemId = Number(prompt("Enter Item ID to order (1-5):"));
+let quantity = Number(prompt("Enter quantity:"));
+let isMember = confirm("Are you a registered member?");
+
+let selected = menu.find(item => item.id === itemId);
+console.log("Selected item:", selected);
+
+let availableNames = menu.filter(i => i.available).map(i => i.name);
+console.log("Available items:", availableNames);
+
+let cheap = menu.filter(i => i.price < 200);
+console.log("Items below ₹200:", cheap);
+
+menu.filter(i => i.available).forEach(i => {
+console.log(i.name + " - ₹" + i.price);
+});
+
+let menuTotal = menu.reduce((sum, i) => sum + i.price, 0);
+console.log("Total menu value: ₹" + menuTotal);
+
+let totalAmount = 0;
+totalAmount += selected.price;
+totalAmount *= quantity;
+
+let bigOrder = totalAmount >= 500;
+let discountRate = bigOrder ? (isMember ? 15 : 5) : 0;
+let discount = totalAmount * discountRate / 100;
+let payable = totalAmount - discount;
+
+alert(
+"Customer: " + customerName +
+"\nItem: " + selected.name +
+"\nQuantity: " + quantity +
+"\nTotal Amount: ₹" + totalAmount +
+"\nDiscount: ₹" + discount +
+"\nFinal Payable: ₹" + payable
+);
+</script>
+</body>
+</html>+
